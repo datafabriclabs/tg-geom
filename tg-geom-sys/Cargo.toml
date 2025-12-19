@@ -1,0 +1,24 @@
+[package]
+name = "tg-geom-sys"
+version.workspace = true
+edition.workspace = true
+authors.workspace = true
+keywords.workspace = true
+categories.workspace = true
+repository.workspace = true
+description = "Low-level bindings for the `TG` Geometry library."
+documentation = "https://docs.rs/tg-geom-sys"
+license = "MIT"
+links = "tg"
+include = ["build.rs", "src/", "tg/tg.h", "tg/tg.c", "tg/LICENSE"]
+
+[features]
+default = ["atomics"]
+atomics = []
+
+[build-dependencies]
+bindgen.workspace = true
+cc.workspace = true
+
+[dependencies]
+libc.workspace = true

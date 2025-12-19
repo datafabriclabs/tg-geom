@@ -1,0 +1,3 @@
+[submodule "tg-geom-sys/tg"]
+	path = tg-geom-sys/tg
+	url = https://github.com/tidwall/tg.git
